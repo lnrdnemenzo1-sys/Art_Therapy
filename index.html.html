@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Art Therapy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="intro">
+    <h1 class="pop-in">Art Therapy</h1>
+    <nav>
+      <ul>
+        <li><a href="mypfp.html">About Me</a></li>
+        <li><a href="#about-us">About Us</a></li>
+        <li><a href="#menu">Our Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="about-us" class="fade-in">
+    <h2>About Us</h2>
+    <p>Art Therapy is a creative platform that helps people relax and heal through artistic expression. Our mission is
+      to inspire everyone to discover peace through art.</p>
+  </section>
+
+  <img src="artmu.jpg" alt="Museum" class="fade-in main-img" />
+
+  <section id="menu" class="fade-in">
+    <h2>Our Menu of Arts</h2>
+
+    <div class="menu-category">
+      <h3>Painting list</h3>
+      <div class="menu-grid">
+        <a href="my animal painting.html"><img src="manimal.jpg" alt=""></a>
+        <a href="my cat painting.html"><img src="mcat.jpg" alt=""></a>
+        <a href="my cherry blossom painting.html"><img src="mcherry.jpg" alt=""></a>
+        <a href="my landscape painting.html"><img src="myland3.jpg" alt=""></a>
+        <a href="my flower painting.html"><img src="mflo.jpg" alt=""></a>
+        <a href="my leonardo da vinci painting.html"><img src="myleo3.jpg" alt=""></a>
+        <a href="my stary night.html"><img src="mynight.jpg" alt=""></a>
+        <a href="my statue painting.html"><img src="mytone2.jpg" alt=""></a>
+        <a href="my sunset painting.html"><img src="my sunset painting2.jpg" alt=""></a>
+        <a href="my vase painting.html"><img src="myvace2.jpg" alt=""></a>
+      </div>
+    </div>
+
+    <div class="menu-category">
+      <h3>Sketch list</h3>
+      <div class="menu-grid">
+        <a href="our angel sketch.html"><img src="oangel.jpg" alt=""></a>
+        <a href="our architecture sketch.html"><img src="ourarchi2.jpg" alt=""></a>
+        <a href="our cat sketch.html"><img src="ourcat2.jpg" alt=""></a>
+        <a href="our faces sketch.html"><img src="ourface1.jpg" alt=""></a>
+        <a href="our flower sketch.html"><img src="ourflo2.jpg" alt=""></a>
+        <a href="our nature sketch.html"><img src="ournature2.jpg" alt=""></a>
+        <a href="our person sketch.html"><img src="ourperon1.jpg" alt=""></a>
+        <a href="our eathetic sketch.html"><img src="ourtic2.jpg" alt=""></a>
+        <a href="our statue sketch.html"><img src="ourtonedra2.jpg" alt=""></a>
+        <a href="our three sketch.html"><img src="ourtree3.jpg" alt=""></a>
+      </div>
+    </div>
+
+    <div class="menu-category">
+      <h3>Sculptures list</h3>
+      <div class="menu-grid">
+        <a href="An Angel sculpture.html"><img src="ourangel3.jpg" alt=""></a>
+        <a href="An Animal sculpture.html"><img src="oculp.jpg" alt=""></a>
+        <a href="An Body sculpture.html"><img src="anbody2.jpg" alt=""></a>
+        <a href="An face sculpture.html"><img src="anface2.jpg" alt=""></a>
+        <a href="An Hand sculpture.html"><img src="anhand3.jpg" alt=""></a>
+        <a href="An Modern sculpture.html"><img src="anmodern1.jpg" alt=""></a>
+        <a href="An Object sculpture.html"><img src="anob2.jpg" alt=""></a>
+        <a href="An Roman sculpture.html"><img src="anroman3.jpg" alt=""></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="fade-in">
+    <h2>Contact Us</h2>
+    <p>Email: arttherapy@example.com</p>
+    <button class="contact-btn">Send a Message</button>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <p>&copy; 2025 Coffee Lovers. All rights reserved.</p>
+    <div class="social-links">
+      <a href="https://facebook.com" target="_blank">Facebook</a>
+      <a href="https://instagram.com" target="_blank">Instagram</a>
+      <a href="https://twitter.com" target="_blank">twitter</a>
+    </div>
+  </footer>
+</body>
+
+<script>
+  // Scroll animation
+  const faders = document.querySelectorAll('.fade-in');
+  const appearOptions = { threshold: 0.3 };
+  const appearOnScroll = new IntersectionObserver(function (entries, observer) {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    });
+  }, appearOptions);
+  faders.forEach(fader => appearOnScroll.observe(fader));
+</script>
+</body>
+
+</html>
